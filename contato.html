@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contato – SB Inspeções</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">
+        <img src="assets/logo-sb-inspecoes.png" alt="SB Inspeções" class="logo-img">
+      </div>
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="servicos.html">Serviços</a>
+        <a href="contato.html" class="active btn-menu">Contato</a>
+      </nav>
+      <button class="btn-mobile" onclick="toggleMenu()">☰</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container contact-grid">
+      <div>
+        <h1>Fale com a SB Inspeções</h1>
+        <p class="lead">
+          Envie uma mensagem com as principais informações sobre sua necessidade
+          em NR-13 e retornaremos com as orientações e orçamento.
+        </p>
+
+        <form action="mailto:contato@sbinspecoes.com.br" method="post" enctype="text/plain">
+          <div class="form-group">
+            <label for="nome">Nome</label>
+            <input type="text" id="nome" name="Nome" required />
+          </div>
+          <div class="form-group">
+            <label for="empresa">Empresa</label>
+            <input type="text" id="empresa" name="Empresa" />
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="Email" required />
+          </div>
+          <div class="form-group">
+            <label for="telefone">Telefone/WhatsApp</label>
+            <input type="text" id="telefone" name="Telefone" />
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem</label>
+            <textarea id="mensagem" name="Mensagem" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Enviar mensagem</button>
+        </form>
+      </div>
+
+      <div>
+        <h2>Outros canais</h2>
+        <p><strong>E-mail:</strong> <a href="mailto:contato@sbinspecoes.com.br">contato@sbinspecoes.com.br</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5519974056498" target="_blank">(19) 97405-6498</a></p>
+        <p><strong>Cidade:</strong> Santa Bárbara d’Oeste – SP</p>
+        <p style="margin-top:0.75rem;">
+          Para orçamentos, você também pode enviar diretamente uma mensagem
+          pelo WhatsApp informando o tipo de equipamento e a necessidade em NR-13.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p>© <span id="ano"></span> SB Inspeções – Engenharia e Segurança</p>
+      <p>Santa Bárbara d’Oeste – SP</p>
+      <p>
+        E-mail: <a href="mailto:contato@sbinspecoes.com.br">contato@sbinspecoes.com.br</a> • 
+        WhatsApp: <a href="https://wa.me/5519974056498" target="_blank">(19) 97405-6498</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

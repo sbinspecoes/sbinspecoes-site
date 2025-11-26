@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Serviços – SB Inspeções</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">
+        <img src="assets/logo-sb-inspecoes.png" alt="SB Inspeções" class="logo-img">
+      </div>
+      <nav class="menu">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="servicos.html" class="active">Serviços</a>
+        <a href="contato.html" class="btn-menu">Contato</a>
+      </nav>
+      <button class="btn-mobile" onclick="toggleMenu()">☰</button>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1>Serviços em NR-13</h1>
+      <p class="lead">
+        Oferecemos um conjunto completo de serviços voltados à adequação e
+        manutenção da conformidade com a NR-13, desde inspeções até emissão
+        de documentos técnicos.
+      </p>
+
+      <div class="service-grid">
+        <div class="service-card">
+          <img src="assets/servicos-vasos.jpg" alt="Vasos de pressão">
+          <div class="service-card-body">
+            <h3>Inspeção de vasos de pressão</h3>
+            <p>
+              Inspeções internas e externas, ensaios, verificação de requisitos
+              de segurança, definição de PMTA e categorização do equipamento.
+            </p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="assets/servicos-caldeiras.jpg" alt="Caldeiras">
+          <div class="service-card-body">
+            <h3>Inspeção de caldeiras e tubulações</h3>
+            <p>
+              Inspeções de segurança e integridade, verificação de dispositivos
+              de proteção, instrumentação e condições operacionais.
+            </p>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <img src="assets/servicos-laudos.jpg" alt="Laudos técnicos">
+          <div class="service-card-body">
+            <h3>Prontuário Técnico e laudos</h3>
+            <p>
+              Elaboração ou atualização de prontuários técnicos, com memorial
+              descritivo, desenhos, cálculos e demais informações requeridas,
+              além de laudos de calibração.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p>© <span id="ano"></span> SB Inspeções – Engenharia e Segurança</p>
+      <p>Santa Bárbara d’Oeste – SP</p>
+      <p>
+        E-mail: <a href="mailto:contato@sbinspecoes.com.br">contato@sbinspecoes.com.br</a> • 
+        WhatsApp: <a href="https://wa.me/5519974056498" target="_blank">(19) 97405-6498</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
